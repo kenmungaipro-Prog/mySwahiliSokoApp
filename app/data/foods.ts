@@ -1,0 +1,42 @@
+export const foods = [
+  {
+    id: 1,
+    name: "Pilau ya Nyama",
+    price: 450,
+    image: "images/images_1.jpeg",
+    category: "Main",
+    description: "Fragrant spiced rice cooked with tender beef, served with kachumbari.",
+  },
+  {
+    id: 2,
+    name: "Biriani ya Kuku",
+    price: 500,
+    image: "images/images_2.jpeg",
+    category: "Main",
+    description: "Aromatic chicken biryani with layered rice, warm spices and fresh herbs.",
+  },
+  {
+    id: 3,
+    name: "Chapati & Beans",
+    price: 250,
+    image: "images/images_3.jpeg",
+    category: "Staple",
+    description: "Soft chapati served with slow-cooked beans in a light tomato sauce.",
+  },
+  {
+    id: 4,
+    name: "Samosa za Nyama",
+    price: 150,
+    image: "images/images.jpeg",
+    category: "Snack",
+    description: "Crispy pastry pockets filled with seasoned minced beef and onions.",
+  },
+  {
+    id: 5,
+    name: "Kuku Choma",
+    price: 600,
+    image: "images/hero011.png",
+    category: "Grill",
+    description: "Charcoal-grilled chicken marinated in tangy spices, served with chutney.",
+  },
+];

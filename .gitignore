@@ -1,7 +1,46 @@
+# =====================
+# OS / System Files
+# =====================
 .DS_Store
-.env
-/node_modules/
+Thumbs.db
 
-# React Router
-/.react-router/
-/build/
+# =====================
+# Environment Files
+# =====================
+.env
+.env.*
+laravel/.env
+laravel/.env.*
+
+# =====================
+# Node / React
+# =====================
+node_modules/
+build/
+.react-router/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+
+# =====================
+# Laravel Dependencies
+# =====================
+laravel/vendor/
+laravel/bootstrap/cache/*.php
+laravel/public/hot
+laravel/public/storage
+laravel/storage/*.key
+laravel/storage/framework/cache/*
+laravel/storage/framework/sessions/*
+laravel/storage/framework/views/*
+laravel/storage/logs/*
+laravel/.phpunit.result.cache
+laravel/composer.lock
+
+# =====================
+# Editor / IDE Files
+# =====================
+.vscode/
+.idea/
+*.swp
